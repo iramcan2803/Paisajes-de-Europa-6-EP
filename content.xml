@@ -1,0 +1,2238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506181118F1CTSJ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506181118PXU99Y</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Exploramos los paisajes de Europa</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María Irene Ramos Cano</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778081603557</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moszaf2y-cxvj552zq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf2y-cxvj552zq</odePageId>
+      <odeBlockId>block-1777401808018-k4uf9cmeu</odeBlockId>
+      <blockName>Exploramos los paisajes de Europa</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf2y-cxvj552zq</odePageId>
+          <odeBlockId>block-1777401808018-k4uf9cmeu</odeBlockId>
+          <odeIdeviceId>idevice-1777401808016-u1rseif4n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Te imaginas viajar por Europa sin salir del aula?</p>
+<p>En este proyecto nos convertiremos en exploradores para descubrir los paisajes más importantes del continente: atlántico, mediterráneo, continental y de montaña. </p>
+<p>Trabajaremos en equipo, investigaremos con herramientas digitales y construiremos nuestro propio conocimiento a través de la exploración, la reflexión y la creatividad. </p>
+<p><strong>¿Qué haremos?</strong></p>
+<ul>
+<li>Investigar paisajes europeos</li>
+<li>Analizar clima, relieve y vegetación</li>
+<li>Crear una presentación digital</li>
+<li>Expone nuestro trabajo</li>
+</ul>
+<p><strong>¿Por qué este proyecto?</strong></p>
+<p>Porque aprender geografía no es memorizar...es comprender el mundo que nos rodea.</p>
+<p>¡Comienza la aventura!</p>
+<p><img src="{{context_path}}/content/resources/nadinnandin-carpathians-7228042_1920.jpg" width="1366" height="911" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777401808016-u1rseif4n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Te imaginas viajar por Europa sin salir del aula?</p>\n<p>En este proyecto nos convertiremos en exploradores para descubrir los paisajes más importantes del continente: atlántico, mediterráneo, continental y de montaña. </p>\n<p>Trabajaremos en equipo, investigaremos con herramientas digitales y construiremos nuestro propio conocimiento a través de la exploración, la reflexión y la creatividad. </p>\n<p><strong>¿Qué haremos?</strong></p>\n<ul>\n<li>Investigar paisajes europeos</li>\n<li>Analizar clima, relieve y vegetación</li>\n<li>Crear una presentación digital</li>\n<li>Expone nuestro trabajo</li>\n</ul>\n<p><strong>¿Por qué este proyecto?</strong></p>\n<p>Porque aprender geografía no es memorizar...es comprender el mundo que nos rodea.</p>\n<p>¡Comienza la aventura!</p>\n<p><img src=\"{{context_path}}/content/resources/nadinnandin-carpathians-7228042_1920.jpg\" width=\"1366\" height=\"911\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf33-f791q5hj8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. ¿Qué vamos a aprender?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. ¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf33-f791q5hj8</odePageId>
+      <odeBlockId>block-1777480794132-d9zl4mdox</odeBlockId>
+      <blockName>Objetivos de aprendizaje</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf33-f791q5hj8</odePageId>
+          <odeBlockId>block-1777480794132-d9zl4mdox</odeBlockId>
+          <odeIdeviceId>idevice-1777480794130-rwlc52l4x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Identificar diferentes paisajes de Europa</li>
+<li>Comprender sus características</li>
+<li>Buscar información fiable en internet</li>
+<li>Trabajar en equipo</li>
+<li>Crear contenidos digitales</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480794130-rwlc52l4x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Identificar diferentes paisajes de Europa</li>\n<li>Comprender sus características</li>\n<li>Buscar información fiable en internet</li>\n<li>Trabajar en equipo</li>\n<li>Crear contenidos digitales</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf33-f791q5hj8</odePageId>
+      <odeBlockId>block-1777480839269-xdihin1mv</odeBlockId>
+      <blockName>¿Cómo aprenderemos?</blockName>
+      <iconName>discuss</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf33-f791q5hj8</odePageId>
+          <odeBlockId>block-1777480839269-xdihin1mv</odeBlockId>
+          <odeIdeviceId>idevice-1777480839268-gpy2tm1pg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Trabajo cooperativo</li>
+<li>Uso de herramientas digitales</li>
+<li>Aprendizaje basado en proyectos</li>
+</ul>
+<p>Cada alumno/a podrá avanzar a su ritmo, con apoyo visual, digital y colaborativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480839268-gpy2tm1pg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Trabajo cooperativo</li>\n<li>Uso de herramientas digitales</li>\n<li>Aprendizaje basado en proyectos</li>\n</ul>\n<p>Cada alumno/a podrá avanzar a su ritmo, con apoyo visual, digital y colaborativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf36-yri8c660i</odePageId>
+  <odeParentPageId>page-moszaf33-f791q5hj8</odeParentPageId>
+  <pageName>Objetivos de aprendizaje</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Objetivos de aprendizaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Objetivos y competencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Objetivos de aprendizaje</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf36-yri8c660i</odePageId>
+      <odeBlockId>block-1777480059543-9ta1sh5l4</odeBlockId>
+      <blockName></blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf36-yri8c660i</odePageId>
+          <odeBlockId>block-1777480059543-9ta1sh5l4</odeBlockId>
+          <odeIdeviceId>idevice-1777480059540-yxu7oqc00</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Identificar diferentes paisajes de Europa</li>
+<li>Comprender sus características</li>
+<li>Buscar información fiable en internet</li>
+<li>Trabajar en equipo</li>
+<li>Crear contenidos digitales</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480059540-yxu7oqc00","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Identificar diferentes paisajes de Europa</li>\n<li>Comprender sus características</li>\n<li>Buscar información fiable en internet</li>\n<li>Trabajar en equipo</li>\n<li>Crear contenidos digitales</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf38-zirvic6aq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Guía didáctica</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf38-zirvic6aq</odePageId>
+      <odeBlockId>block-1777480402880-npc7hdvnc</odeBlockId>
+      <blockName>Descripción del proyecto</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf38-zirvic6aq</odePageId>
+          <odeBlockId>block-1777480402880-npc7hdvnc</odeBlockId>
+          <odeIdeviceId>idevice-1777480402868-vjeaswebp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>"Exploramos los paisajes de Europa" es una SdA dirigida al 3er ciclo de Educación Primaria, centrada en el conocimiento del medio natural europeo a través de metodologías activas y el uso de herramientas digitales. </p>
+<p>El alumnado investiga distintos tipos de paisajes (atlántico, mediterráneo, continental y de montaña), analizando sus características y elaborando una presentación digital que será expuesta al grupo-clase. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480402868-vjeaswebp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>\"Exploramos los paisajes de Europa\" es una SdA dirigida al 3er ciclo de Educación Primaria, centrada en el conocimiento del medio natural europeo a través de metodologías activas y el uso de herramientas digitales. </p>\n<p>El alumnado investiga distintos tipos de paisajes (atlántico, mediterráneo, continental y de montaña), analizando sus características y elaborando una presentación digital que será expuesta al grupo-clase. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf38-zirvic6aq</odePageId>
+      <odeBlockId>block-1777480619530-ire6kmyfj</odeBlockId>
+      <blockName>Finalidad educativa</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf38-zirvic6aq</odePageId>
+          <odeBlockId>block-1777480619530-ire6kmyfj</odeBlockId>
+          <odeIdeviceId>idevice-1777480619528-kzqc4wsmm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto tiene como finalidad:</p>
+<ul>
+<li>Favorecer la compresión del entorno natural europeo</li>
+<li>Desarrollar la competencia digital del alumnado</li>
+<li>Fomentar el trabajo cooperativo</li>
+<li>Potenciar la expresión oral y la comunicación</li>
+</ul>
+<p>Se busca que el alumnado no solo adquiera conocimientos, sino que sea capaz de <strong>analizar, organizar y comunicar información de forma autónoma y crítica.</strong> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480619528-kzqc4wsmm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto tiene como finalidad:</p>\n<ul>\n<li>Favorecer la compresión del entorno natural europeo</li>\n<li>Desarrollar la competencia digital del alumnado</li>\n<li>Fomentar el trabajo cooperativo</li>\n<li>Potenciar la expresión oral y la comunicación</li>\n</ul>\n<p>Se busca que el alumnado no solo adquiera conocimientos, sino que sea capaz de <strong>analizar, organizar y comunicar información de forma autónoma y crítica.</strong> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+  <odeParentPageId>page-moszaf38-zirvic6aq</odeParentPageId>
+  <pageName>Relación tareas - criterios</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Relación tareas - criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Relación tareas - criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+      <odeBlockId>block-1777480987436-ay910vlgz</odeBlockId>
+      <blockName>Metodología</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+          <odeBlockId>block-1777480987436-ay910vlgz</odeBlockId>
+          <odeIdeviceId>idevice-1777480987435-8llxoz3l1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La propuesta se basa en un enfoque de:</p>
+<ul>
+<li>Aprendizaje Basado en Proyectos (ABP)</li>
+<li>Trabajo cooperativo (roles dentro del grupo)</li>
+<li>Aprendizaje activo y significativo</li>
+</ul>
+<p>El alumnado es protagonista de su aprendizaje, mientras que el docente actúa como guía y facilitador del proceso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480987435-8llxoz3l1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La propuesta se basa en un enfoque de:</p>\n<ul>\n<li>Aprendizaje Basado en Proyectos (ABP)</li>\n<li>Trabajo cooperativo (roles dentro del grupo)</li>\n<li>Aprendizaje activo y significativo</li>\n</ul>\n<p>El alumnado es protagonista de su aprendizaje, mientras que el docente actúa como guía y facilitador del proceso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+      <odeBlockId>block-1777481105549-a00wbpwpj</odeBlockId>
+      <blockName>Organización del proyecto</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+          <odeBlockId>block-1777481105549-a00wbpwpj</odeBlockId>
+          <odeIdeviceId>idevice-1777481105548-gj8zundd9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto se desarrolla en varias fases:</p>
+<ol>
+<li>Activación de conocimientos previos > Identificación del medio natural.</li>
+<li>Presentación de la tarea y organización de grupos > Interacción respetuosa y normas.</li>
+<li>Búsqueda y selección de información > Uso responsable de recursos digitales y comprensión de paisajes.</li>
+<li>Creación del producto final > Creación digital</li>
+<li>Exposición oral > Comunicación oral</li>
+<li>Evaluación y reflexión > Reflexión y mejora</li>
+</ol>
+<p>Cada fase incorpora actividades que permiten avanzar progresivamente en la adquisición de los aprendizajes.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777481105548-gj8zundd9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto se desarrolla en varias fases:</p>\n<ol>\n<li>Activación de conocimientos previos > Identificación del medio natural.</li>\n<li>Presentación de la tarea y organización de grupos > Interacción respetuosa y normas.</li>\n<li>Búsqueda y selección de información > Uso responsable de recursos digitales y comprensión de paisajes.</li>\n<li>Creación del producto final > Creación digital</li>\n<li>Exposición oral > Comunicación oral</li>\n<li>Evaluación y reflexión > Reflexión y mejora</li>\n</ol>\n<p>Cada fase incorpora actividades que permiten avanzar progresivamente en la adquisición de los aprendizajes.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+      <odeBlockId>block-1777481403834-fe48jnvad</odeBlockId>
+      <blockName>Atención a la diversidad (DUA)</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+          <odeBlockId>block-1777481403834-fe48jnvad</odeBlockId>
+          <odeIdeviceId>idevice-1777481403832-fdi49fjtt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El diseño del proyecto tiene en cuneta los principios del Diseño Universal para el Aprendizaje:</p>
+<p><strong>Representación</strong></p>
+<ul>
+<li>Uso de imágenes, mapas y recursos visuales</li>
+<li>Apoyo en herramientas digitales</li>
+</ul>
+<p><strong>Acción y expresión</strong><strong></strong></p>
+<ul>
+<li>Elaboración de presentaciones digitales</li>
+<li>Exposición oral</li>
+<li>Trabajo cooperativo</li>
+</ul>
+<p><strong>Implicación</strong></p>
+<ul>
+<li>Actividades motivadoras y contextualizadas</li>
+<li>Elección y participación activa del alumnado</li>
+</ul>
+<p>Además, se contemplan medidas como:</p>
+<ul>
+<li>Apoyo entre iguales</li>
+<li>Adaptación del ritmo de trabajo</li>
+<li>Uso de plantillas guiadas</li>
+</ul>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777481403832-fdi49fjtt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El diseño del proyecto tiene en cuneta los principios del Diseño Universal para el Aprendizaje:</p>\n<p><strong>Representación</strong></p>\n<ul>\n<li>Uso de imágenes, mapas y recursos visuales</li>\n<li>Apoyo en herramientas digitales</li>\n</ul>\n<p><strong>Acción y expresión</strong><strong></strong></p>\n<ul>\n<li>Elaboración de presentaciones digitales</li>\n<li>Exposición oral</li>\n<li>Trabajo cooperativo</li>\n</ul>\n<p><strong>Implicación</strong></p>\n<ul>\n<li>Actividades motivadoras y contextualizadas</li>\n<li>Elección y participación activa del alumnado</li>\n</ul>\n<p>Además, se contemplan medidas como:</p>\n<ul>\n<li>Apoyo entre iguales</li>\n<li>Adaptación del ritmo de trabajo</li>\n<li>Uso de plantillas guiadas</li>\n</ul>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+      <odeBlockId>block-1777481697542-c43grj1pb</odeBlockId>
+      <blockName>Uso de la tecnología</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3b-wzq4b6f51</odePageId>
+          <odeBlockId>block-1777481697542-c43grj1pb</odeBlockId>
+          <odeIdeviceId>idevice-1777481697541-uam03v33l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto integra el uso de herramientas digitales como:</p>
+<ul>
+<li>Canva (creación de presentaciones)</li>
+<li>Recursos web para la investigación</li>
+<li>Plataformas de curación de contenidos</li>
+</ul>
+<p>El uso de la tecnología se realiza de forma segura, responsable y con una finalidad educativa clara.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777481697541-uam03v33l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto integra el uso de herramientas digitales como:</p>\n<ul>\n<li>Canva (creación de presentaciones)</li>\n<li>Recursos web para la investigación</li>\n<li>Plataformas de curación de contenidos</li>\n</ul>\n<p>El uso de la tecnología se realiza de forma segura, responsable y con una finalidad educativa clara.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3f-fp8ix9puz</odePageId>
+  <odeParentPageId>page-moszaf38-zirvic6aq</odeParentPageId>
+  <pageName>Orientaciones docentes</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Orientaciones docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Orientaciones docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3f-fp8ix9puz</odePageId>
+      <odeBlockId>block-1777481986890-vkwnr3g4j</odeBlockId>
+      <blockName></blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3f-fp8ix9puz</odePageId>
+          <odeBlockId>block-1777481986890-vkwnr3g4j</odeBlockId>
+          <odeIdeviceId>idevice-1777481986889-b3yxsbzkk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para una correcta implementación del proyecto se recomienda:</p>
+<ul>
+<li>Explicar claramente los objetivos y las fases</li>
+<li>Asignar roles dentro de los grupos</li>
+<li>Supervisar la búsqueda de información</li>
+<li>Proporcionar modelos o ejemplos</li>
+<li>Acompañar el proceso de creación</li>
+<li>Favorecer un clima de respeto y colaboración </li>
+</ul>
+<p>Asimismo, es importante prever posibles dificultades técnicas y contar con alternativas para garantizar el desarrollo de la actividad. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777481986889-b3yxsbzkk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para una correcta implementación del proyecto se recomienda:</p>\n<ul>\n<li>Explicar claramente los objetivos y las fases</li>\n<li>Asignar roles dentro de los grupos</li>\n<li>Supervisar la búsqueda de información</li>\n<li>Proporcionar modelos o ejemplos</li>\n<li>Acompañar el proceso de creación</li>\n<li>Favorecer un clima de respeto y colaboración </li>\n</ul>\n<p>Asimismo, es importante prever posibles dificultades técnicas y contar con alternativas para garantizar el desarrollo de la actividad. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3f-fp8ix9puz</odePageId>
+      <odeBlockId>block-1777483048366-2407fdmmb</odeBlockId>
+      <blockName>Observaciones finales</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3f-fp8ix9puz</odePageId>
+          <odeBlockId>block-1777483048366-2407fdmmb</odeBlockId>
+          <odeIdeviceId>idevice-1777483048364-7njo3ubhk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto permite trabajar de forma integrada contenidos curriculares, competencias clave y habilidades sociales, ofreciendo una experiencia de aprendizaje completa, significativa y motivadora para el alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777483048364-7njo3ubhk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto permite trabajar de forma integrada contenidos curriculares, competencias clave y habilidades sociales, ofreciendo una experiencia de aprendizaje completa, significativa y motivadora para el alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3h-5n97dkbgz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Protección de datos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3h-5n97dkbgz</odePageId>
+      <odeBlockId>block-1777393348991-tjxkhmahj</odeBlockId>
+      <blockName>Infografía</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3h-5n97dkbgz</odePageId>
+          <odeBlockId>block-1777393348991-tjxkhmahj</odeBlockId>
+          <odeIdeviceId>idevice-1777393348989-4v64jifxx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Cuando trabajamos en internet debemos proteger nuestra identidad digital. <img src="{{context_path}}/content/resources/Infografía.png" width="943" height="2000" alt="" /></p>
+<p>Nuestra identidad digital es valiosa: ¡cuídala!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777393348989-4v64jifxx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Cuando trabajamos en internet debemos proteger nuestra identidad digital. <img src=\"{{context_path}}/content/resources/Infografía.png\" width=\"943\" height=\"2000\" alt=\"\" /></p>\n<p>Nuestra identidad digital es valiosa: ¡cuídala!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3j-uoi0ne5ue</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Herramientas de trabajo</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Herramientas de trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Herramientas de trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3j-uoi0ne5ue</odePageId>
+      <odeBlockId>block-1777483345379-473g5y7bw</odeBlockId>
+      <blockName>Padlet alumno</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3j-uoi0ne5ue</odePageId>
+          <odeBlockId>block-1777483345379-473g5y7bw</odeBlockId>
+          <odeIdeviceId>idevice-1777483345378-xf86dkwwo</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/iramcan2803/exploramos-los-paisajes-de-europa-vue0kq5lqwq3uea4" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3j-uoi0ne5ue</odePageId>
+      <odeBlockId>block-1777562163005-y8bsyp4uu</odeBlockId>
+      <blockName>Symbaloo docente</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3j-uoi0ne5ue</odePageId>
+          <odeBlockId>block-1777562163005-y8bsyp4uu</odeBlockId>
+          <odeIdeviceId>idevice-1777562163002-73cnkjnz7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Sin título.png" width="1026" height="632" alt="" /></p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAaB4_nAAA41-5EMIEw==" title="">Paisajes de Europa</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777562163002-73cnkjnz7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Sin título.png\" width=\"1026\" height=\"632\" alt=\"\" /></p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAaB4_nAAA41-5EMIEw==\" title=\"\">Paisajes de Europa</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3m-61pk4h1ol</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Desarrollo del proyecto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Desarrollo del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Desarrollo del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3m-61pk4h1ol</odePageId>
+      <odeBlockId>block-1777562354718-9vfkn2rkp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3m-61pk4h1ol</odePageId>
+          <odeBlockId>block-1777562354718-9vfkn2rkp</odeBlockId>
+          <odeIdeviceId>idevice-1777562354716-lenghswa0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/istockphoto-2218093205-612x612.jpg" width="612" height="409" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777562354716-lenghswa0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/istockphoto-2218093205-612x612.jpg\" width=\"612\" height=\"409\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3n-gb8tf61cx</odePageId>
+  <odeParentPageId>page-moszaf3m-61pk4h1ol</odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3n-gb8tf61cx</odePageId>
+      <odeBlockId>block-1777483601902-kgcv8omw4</odeBlockId>
+      <blockName>Fases del proyecto</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3n-gb8tf61cx</odePageId>
+          <odeBlockId>block-1777483601902-kgcv8omw4</odeBlockId>
+          <odeIdeviceId>idevice-1777483601900-az4b50z60</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ol>
+<li><strong>Activación de ideas previas:</strong> conectar los conocimientos del alumnado con los nuevos contenidos.</li>
+<li><strong>Presentación y organización de grupos :</strong> fomentar la organización, la responsabilidad y el trabajo cooperativo.</li>
+<li><strong>Búsqueda y selección de información (Investigación):</strong> desarrollar la competencia digital y la capacidad de análisis. </li>
+<li><strong>Organización y elaboración del contenido:</strong> comprender y organizar la información de forma coherente.</li>
+<li><strong>Creación del producto:</strong> crear un producto digital claro, atractivo y estructurado.</li>
+<li>Exposición oral: desarrollar la expresión oral y la comunicación. </li>
+<li>Evaluación y reflexión: fomentar la mejora continua y la conciencia del propio aprendizaje. </li>
+</ol>
+<p>Cada fase está diseñada para ayudarte a avanzar paso a paso. Asimismo, el proyecto de desarrollará a lo largo de varias sesiones, combinando trabajo en gran grupo, pequeños grupos e individual, permitiendo una adecuada adaptación al ritmo del alumnado. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777483601900-az4b50z60","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol>\n<li><strong>Activación de ideas previas:</strong> conectar los conocimientos del alumnado con los nuevos contenidos.</li>\n<li><strong>Presentación y organización de grupos :</strong> fomentar la organización, la responsabilidad y el trabajo cooperativo.</li>\n<li><strong>Búsqueda y selección de información (Investigación):</strong> desarrollar la competencia digital y la capacidad de análisis. </li>\n<li><strong>Organización y elaboración del contenido:</strong> comprender y organizar la información de forma coherente.</li>\n<li><strong>Creación del producto:</strong> crear un producto digital claro, atractivo y estructurado.</li>\n<li>Exposición oral: desarrollar la expresión oral y la comunicación. </li>\n<li>Evaluación y reflexión: fomentar la mejora continua y la conciencia del propio aprendizaje. </li>\n</ol>\n<p>Cada fase está diseñada para ayudarte a avanzar paso a paso. Asimismo, el proyecto de desarrollará a lo largo de varias sesiones, combinando trabajo en gran grupo, pequeños grupos e individual, permitiendo una adecuada adaptación al ritmo del alumnado. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3p-wsvnnm3lq</odePageId>
+  <odeParentPageId>page-moszaf3m-61pk4h1ol</odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3p-wsvnnm3lq</odePageId>
+      <odeBlockId>block-1777483804654-imrbva6wf</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3p-wsvnnm3lq</odePageId>
+          <odeBlockId>block-1777483804654-imrbva6wf</odeBlockId>
+          <odeIdeviceId>idevice-1777483804653-ejobwlwch</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Gráfico Línea temporal Fechas Iconos Corporativo Profesional Colorido Multicolor.png" width="1024" height="768" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777483804653-ejobwlwch","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Gráfico Línea temporal Fechas Iconos Corporativo Profesional Colorido Multicolor.png\" width=\"1024\" height=\"768\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3q-gvljcg3uy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Producto final</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3q-gvljcg3uy</odePageId>
+      <odeBlockId>block-1777393780596-xaskifbf4</odeBlockId>
+      <blockName></blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3q-gvljcg3uy</odePageId>
+          <odeBlockId>block-1777393780596-xaskifbf4</odeBlockId>
+          <odeIdeviceId>idevice-1777393780592-nd8y8eycm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mediamodifier-vacation-3033205_1920.jpg" width="1366" height="768" alt="" />El producto final del proyecto será la creación de una presentación digital interactiva con Canva sobre un paisaje europeo. </p>
+<p>Cada grupo deberá incluir:</p>
+<ul>
+<li>Localización geográfica</li>
+<li>Características del paisaje (relieve)</li>
+<li>Clima</li>
+<li>Flora y fauna</li>
+<li>Intervención humana</li>
+<li>Curiosidades<br /></li>
+</ul>
+<p>Además, deberá incorporar imágenes, mapas, y elementos visuales atractivos. Canva nos permite crear presentaciones visuales, trabajar en equipo y organizar la información de forma clara.</p>
+<p>La presentación será expuesta al resto de la clase, fomentando la comunicación oral y el aprendizaje cooperativo. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777393780592-nd8y8eycm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mediamodifier-vacation-3033205_1920.jpg\" width=\"1366\" height=\"768\" alt=\"\" />El producto final del proyecto será la creación de una presentación digital interactiva con Canva sobre un paisaje europeo. </p>\n<p>Cada grupo deberá incluir:</p>\n<ul>\n<li>Localización geográfica</li>\n<li>Características del paisaje (relieve)</li>\n<li>Clima</li>\n<li>Flora y fauna</li>\n<li>Intervención humana</li>\n<li>Curiosidades<br /></li>\n</ul>\n<p>Además, deberá incorporar imágenes, mapas, y elementos visuales atractivos. Canva nos permite crear presentaciones visuales, trabajar en equipo y organizar la información de forma clara.</p>\n<p>La presentación será expuesta al resto de la clase, fomentando la comunicación oral y el aprendizaje cooperativo. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3s-ija2m5i45</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3s-ija2m5i45</odePageId>
+      <odeBlockId>block-1777481877316-c2pe4izkz</odeBlockId>
+      <blockName></blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3s-ija2m5i45</odePageId>
+          <odeBlockId>block-1777481877316-c2pe4izkz</odeBlockId>
+          <odeIdeviceId>idevice-1777481877315-xzm6i4kqv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación del proyecto es:</p>
+<p>Se basa en la observación del proceso, la valoración del producto final y la reflexión del propio alumnado.</p>
+<p>Se utilizan diferentes instrumentos que permiten valorar tanto el aprendizaje individual como el trabajo en grupo, fomentando la autoevaluación y la mejora continua.</p>
+<p><img src="{{context_path}}/content/resources/ikruemel-survey-7046888.jpg" width="1366" height="911" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777481877315-xzm6i4kqv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación del proyecto es:</p>\n<p>Se basa en la observación del proceso, la valoración del producto final y la reflexión del propio alumnado.</p>\n<p>Se utilizan diferentes instrumentos que permiten valorar tanto el aprendizaje individual como el trabajo en grupo, fomentando la autoevaluación y la mejora continua.</p>\n<p><img src=\"{{context_path}}/content/resources/ikruemel-survey-7046888.jpg\" width=\"1366\" height=\"911\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3u-581hn3bhe</odePageId>
+  <odeParentPageId>page-moszaf3s-ija2m5i45</odeParentPageId>
+  <pageName>Criterios</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3u-581hn3bhe</odePageId>
+      <odeBlockId>block-1777484608618-xn71630tv</odeBlockId>
+      <blockName>Criterios de Evaluación</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3u-581hn3bhe</odePageId>
+          <odeBlockId>block-1777484608618-xn71630tv</odeBlockId>
+          <odeIdeviceId>idevice-1777484608617-xkhkw2umg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los criterios de evaluación permiten valorar el grado de adquisición de los aprendizajes a lo largo del proyecto.</p>
+<p>Estos criterios están relacionados con las diferentes actividades realizadas y tienen en cuenta tanto el proceso como el resultado final. Son los siguientes:</p>
+<ul>
+<li>Identificar y analizar las características de los paisajes de Europa, reconociendo sus elementos principales (relieve, clima, vegetación).</li>
+<li>Buscar, seleccionar y organizar información relevante utilizando recursos digitales de forma segura y eficaz.</li>
+<li>Comprender la relación entre los distintos elementos del medio natural y su influencia en los paisajes.</li>
+<li>Elaborar una presentación digital estructurada, integrando texto, imágenes y otros recursos visuales.</li>
+<li>Comunicar la información de forma clara y ordenada mediante la exposición oral.</li>
+<li>Participar activamente en el trabajo en grupo, respetando normas, roles y opiniones de compañeros.</li>
+<li>Reflexionar sobre el propio aprendizaje y el trabajo realizado, identificando aspectos de mejora.</li>
+</ul>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777484608617-xkhkw2umg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los criterios de evaluación permiten valorar el grado de adquisición de los aprendizajes a lo largo del proyecto.</p>\n<p>Estos criterios están relacionados con las diferentes actividades realizadas y tienen en cuenta tanto el proceso como el resultado final. Son los siguientes:</p>\n<ul>\n<li>Identificar y analizar las características de los paisajes de Europa, reconociendo sus elementos principales (relieve, clima, vegetación).</li>\n<li>Buscar, seleccionar y organizar información relevante utilizando recursos digitales de forma segura y eficaz.</li>\n<li>Comprender la relación entre los distintos elementos del medio natural y su influencia en los paisajes.</li>\n<li>Elaborar una presentación digital estructurada, integrando texto, imágenes y otros recursos visuales.</li>\n<li>Comunicar la información de forma clara y ordenada mediante la exposición oral.</li>\n<li>Participar activamente en el trabajo en grupo, respetando normas, roles y opiniones de compañeros.</li>\n<li>Reflexionar sobre el propio aprendizaje y el trabajo realizado, identificando aspectos de mejora.</li>\n</ul>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3u-581hn3bhe</odePageId>
+      <odeBlockId>block-1777484977349-s6eoyczo8</odeBlockId>
+      <blockName>¿Para qué sirven?</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3u-581hn3bhe</odePageId>
+          <odeBlockId>block-1777484977349-s6eoyczo8</odeBlockId>
+          <odeIdeviceId>idevice-1777484977348-rtj4luhth</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/tanrica-ai-generated-8806323.jpg" width="1366" height="1366" alt="" />Estos criterios permiten:</p>
+<ul>
+<li>Guiar el aprendizaje del alumnado</li>
+<li>Hacer transparente el proceso de evaluación</li>
+<li>Favorecer la autoevaluación</li>
+<li>Valorar tanto el trabajo individual como el grupal</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777484977348-rtj4luhth","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/tanrica-ai-generated-8806323.jpg\" width=\"1366\" height=\"1366\" alt=\"\" />Estos criterios permiten:</p>\n<ul>\n<li>Guiar el aprendizaje del alumnado</li>\n<li>Hacer transparente el proceso de evaluación</li>\n<li>Favorecer la autoevaluación</li>\n<li>Valorar tanto el trabajo individual como el grupal</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3w-yia6rb5d7</odePageId>
+  <odeParentPageId>page-moszaf3s-ija2m5i45</odeParentPageId>
+  <pageName>Instrumentos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3w-yia6rb5d7</odePageId>
+      <odeBlockId>block-1777485153812-0veyu7zt4</odeBlockId>
+      <blockName>Rúbrica de evaluación del producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3w-yia6rb5d7</odePageId>
+          <odeBlockId>block-1777485153812-0veyu7zt4</odeBlockId>
+          <odeIdeviceId>idevice-1777485153810-ve3ehxsx7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/1.png" width="1366" height="966" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/2.png" width="1366" height="966" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777485153810-ve3ehxsx7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/1.png\" width=\"1366\" height=\"966\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/2.png\" width=\"1366\" height=\"966\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moszaf3w-yia6rb5d7</odePageId>
+      <odeBlockId>block-1777485216029-8kg9givif</odeBlockId>
+      <blockName>Diana de autoevaluación y coevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3w-yia6rb5d7</odePageId>
+          <odeBlockId>block-1777485216029-8kg9givif</odeBlockId>
+          <odeIdeviceId>idevice-1777485216028-nci53udk3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Ficha de trabajo evaluación docente ilustrativo blanco y negro  (2).png" width="1366" height="966" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777485216028-nci53udk3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Ficha de trabajo evaluación docente ilustrativo blanco y negro  (2).png\" width=\"1366\" height=\"966\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moszaf3y-q3axmykje</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moszaf3y-q3axmykje</odePageId>
+      <odeBlockId>block-1777484049825-7cpre9qac</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moszaf3y-q3axmykje</odePageId>
+          <odeBlockId>block-1777484049825-7cpre9qac</odeBlockId>
+          <odeIdeviceId>idevice-1777484049817-sedchebit</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría:</strong> María Irene Ramos Cano</p>
+<p><strong>Proyecto:</strong> Exploramos los paisajes de Europa</p>
+<p><strong>Nivel:</strong> 6º Educación Primaria</p>
+<p><strong>Licencia:</strong> CC BY-NC-ND 4.0</p>
+<p><strong>Recursos utilizados:</strong></p>
+<ul>
+<li>Padlet (contenido educativo)</li>
+<li>Symbaloo (curación de contenidos)</li>
+<li>Canva (creación digital)</li>
+</ul>
+<p>Este recurso ha sido creado con fines educativos, respetando los derechos de autor y fomentando el uso responsable de la tecnología.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777484049817-sedchebit","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría:</strong> María Irene Ramos Cano</p>\n<p><strong>Proyecto:</strong> Exploramos los paisajes de Europa</p>\n<p><strong>Nivel:</strong> 6º Educación Primaria</p>\n<p><strong>Licencia:</strong> CC BY-NC-ND 4.0</p>\n<p><strong>Recursos utilizados:</strong></p>\n<ul>\n<li>Padlet (contenido educativo)</li>\n<li>Symbaloo (curación de contenidos)</li>\n<li>Canva (creación digital)</li>\n</ul>\n<p>Este recurso ha sido creado con fines educativos, respetando los derechos de autor y fomentando el uso responsable de la tecnología.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
